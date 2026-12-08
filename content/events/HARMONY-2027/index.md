@@ -6,23 +6,21 @@ aliases:
 # Is this the primary user of the site?
 superuser: false
 
-conf_date: 8 - 12 March 2027
+conf_date: 8 - 11 March 2027
 
 conf_location: Worcester Polytechnic Institute, Worcester, MA, USA
 
 important_dates:
+  - name: Early registration closing date (in-person)
+    date: 15 January 2027
+  - name: Breakouts, tutorials, lightning talks and posters submission deadline (rolling acceptance)
+    date: 11 February 2027
+  - name: Final notification of acceptance
+    date: 15 February 2027
   - name: Registration closing date (in-person)
-    date: TBA
+    date: 15 February 2027
   - name: Registration closing date (virtual)
-    date: TBA
-  - name: Breakouts and tutorials submission deadline
-    date: TBA
-  - name: Notification of acceptance for breakout and tutorials
-    date: TBA
-  - name: Lightning talk and poster submission deadline
-    date: TBA
-  - name: Notification of acceptance for lightning talks and posters
-    date: TBA
+    date: 8 March 2027
 
 # Uncomment each link once its HARMONY 2027 form is ready.
 important_links:
@@ -37,10 +35,10 @@ important_links:
 
 information:
 - name: Registration
-  description: Registration will open soon. Details on the registration fee and on in-person and virtual attendance will be announced shortly. Please register as soon as registration opens; this helps us plan the schedule and match your interests to the timing of the breakouts. Only registered attendees will be sent information related to the meeting.
+  description: Registration will open soon. HARMONY 2027 can be attended in person or virtually. Registration fees are US$175 for early in-person registration (by 15 January 2027), US$200 for in-person registration after that date, and US$25 for virtual attendance. The in-person fee covers the venue, lunches and coffee breaks, and the workshop dinner. Please register as soon as registration opens; this helps us plan the schedule and match your interests to the timing of the breakouts. Only registered attendees will be sent information related to the meeting.
   link: https://groups.google.com/g/combine-discuss
 - name: Call for Breakout Sessions and Tutorials
-  description: All attendees can suggest breakout sessions for hacking and/or detailed discussions of certain aspects of one or several of the COMBINE standard(s), metadata and semantic annotations (format-specific or overarching), application and implementations of the COMBINE standards, or any other topic relevant for the COMBINE community. The call for breakouts and tutorials will be announced shortly.
+  description: All attendees can suggest breakout sessions for hacking and/or detailed discussions of certain aspects of one or several of the COMBINE standard(s), metadata and semantic annotations (format-specific or overarching), application and implementations of the COMBINE standards, or any other topic relevant for the COMBINE community. Proposals are reviewed on a rolling basis, so early submissions are accepted early. The call for breakouts and tutorials will be announced shortly.
   link: https://groups.google.com/g/combine-discuss
 - name: Call for Lightning Talks and Posters
   description: Attendees can request a lightning talk (5 min max.) and/or a poster. Talks will take place during the community session and posters will be displayed throughout the meeting. The call for lightning talks and posters will be announced shortly.
@@ -65,7 +63,7 @@ user_groups:
 ---
 
 <style>
-  .h27 { --h27-red: #C41230; --h27-tint: rgba(196, 18, 48, 0.07); }
+  .h27 { --h27-red: #C41230; --h27-tint: rgba(0, 0, 0, 0.04); }
   .dark .h27 { --h27-red: #F26B6B; --h27-tint: rgba(255, 255, 255, 0.06); }
   .h27 h2 { color: var(--h27-red); margin-top: 2rem; }
   /* The template's Information and Topics headings follow .h27 in the same column. */
@@ -95,23 +93,24 @@ user_groups:
 
 <div class="h27">
 
-<img class="h27-banner" src="/images/harmony2027/banner.jpg" alt="HARMONY 2027, March 8 to 12, Worcester, MA, USA: aerial view of the WPI campus and Worcester, with the WPI seal and a map of New England">
+<img class="h27-banner" src="/images/harmony2027/banner.jpg" alt="HARMONY 2027, March 8 to 11, Worcester, MA, USA: aerial view of the WPI campus and Worcester, with the WPI seal and a map of New England">
 
 <img class="h27-combine" src="/images/combine.png" alt="COMBINE logo">
 
 The "**Computational Modeling in Biology**" Network (**COMBINE**) is an initiative to coordinate the development of the various community standards and formats in systems biology, synthetic biology and related fields. HARMONY is a codefest-type meeting, with a focus on development of the standards, interoperability and infrastructure. There are generally not many general discussions or oral presentations during HARMONY; instead, the time is devoted to allowing hands-on hacking and interaction between people focused on practical development of software and standards.
 
-HARMONY 2027 will be held at Worcester Polytechnic Institute (WPI) in Worcester, Massachusetts, USA, from 8 to 12 March 2027.
+HARMONY 2027 will be held at Worcester Polytechnic Institute (WPI) in Worcester, Massachusetts, USA, from 8 to 11 March 2027.
 
 The local organizer is <a href="https://www.wpi.edu/people/faculty/emyoung">Eric M. Young</a>, Associate Professor of Chemical Engineering at WPI.
 
 <div class="h27-glance">
 <h3>At a glance</h3>
 <dl>
-<dt>When</dt><dd>Monday 8 to Friday 12 March 2027</dd>
+<dt>When</dt><dd>Monday 8 to Thursday 11 March 2027</dd>
 <dt>Where</dt><dd>Salisbury Laboratories, Worcester Polytechnic Institute (WPI), Worcester, Massachusetts, USA</dd>
 <dt>Format</dt><dd>Codefest: hands-on development of the COMBINE standards and their tools</dd>
-<dt>Registration</dt><dd>Opening soon; fee to be announced</dd>
+<dt>Attendance</dt><dd>In person or virtual</dd>
+<dt>Registration</dt><dd>Opening soon; US$175 in person by 15 January, US$200 after, US$25 virtual</dd>
 </dl>
 </div>
 
