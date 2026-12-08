@@ -2828,222 +2828,141 @@ For evening meals there is a great selection of a wide variety of restaurants a 
 &lt;td>CellML, COMBINE Archive, Multicellular Modelling, OMEX Metadata, SBGN, SBML, SED-ML, PE-TAB, FROG&lt;/td>
 &lt;/tr>
 &lt;/tbody>
-&lt;/table></description></item><item><title>HARMONY 2027</title><link>/events/harmony-2027/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/events/harmony-2027/</guid><description>&lt;img src="/images/combine.png" alt="combine logo" class="img-responsive">
-&lt;br/>
+&lt;/table></description></item><item><title>HARMONY 2027</title><link>/events/harmony-2027/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/events/harmony-2027/</guid><description>&lt;style>
+.h27 { --h27-red: #C41230; --h27-tint: rgba(0, 0, 0, 0.04); }
+.dark .h27 { --h27-red: #F26B6B; --h27-tint: rgba(255, 255, 255, 0.06); }
+.h27 h2 { color: var(--h27-red); margin-top: 2rem; }
+/* The template's Information and Topics headings follow .h27 in the same column. */
+.h27 ~ h2, .h27 ~ h2 span { color: #C41230 !important; }
+.dark .h27 ~ h2, .dark .h27 ~ h2 span { color: #F26B6B !important; }
+/* The template's title and left-column headings, on this page only (browsers without :has keep the COMBINE colours). */
+.container:has(.h27) .col-lg-4 h1, .container:has(.h27) h2 { color: #C41230 !important; }
+.dark .container:has(.h27) h2 { color: #F26B6B !important; }
+.dark .container:has(.h27) .col-lg-4 h1 { color: #E6E6E6 !important; }
+.h27-banner { width: 100%; height: auto; border-radius: 6px; margin-bottom: 1.5rem; }
+.h27-glance { background: var(--h27-tint); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.h27-glance h3 { color: var(--h27-red); margin-top: 0; font-size: 1.2rem; }
+.h27-glance dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1rem; margin: 0; }
+.h27-glance dt { font-weight: 700; }
+.h27-glance dd { margin: 0; }
+.h27-combine { display: block; width: 70%; max-width: 560px; height: auto; margin: 0.5rem 0 1.25rem; }
+/* Tables: replace the theme's always-on scrollbar, small text and stripes. */
+.h27 { --h27-line: rgba(0, 0, 0, 0.12); }
+.dark .h27 { --h27-line: rgba(255, 255, 255, 0.14); }
+.h27 table { display: table; width: 100%; overflow: visible; font-size: 0.9rem; margin: 0.75rem 0 1.5rem; }
+.h27 table th, .h27 table td { padding: 0.6rem 0.75rem; border-top: 1px solid var(--h27-line); border-bottom: 0; background: transparent !important; }
+.h27 table thead th { background: var(--h27-tint) !important; vertical-align: bottom; }
+.h27 table td:first-child { font-weight: 600; }
+.h27 h4 { margin-top: 1.5rem; }
+@media (max-width: 576px) { .h27 table th, .h27 table td { padding: 0.45rem 0.4rem; } }
+&lt;/style>
+&lt;div class="h27">
+&lt;img class="h27-banner" src="/images/harmony2027/banner.jpg" alt="HARMONY 2027, March 8 to 11, Worcester, MA, USA: aerial view of the WPI campus and Worcester, with the WPI seal and a map of New England">
+&lt;img class="h27-combine" src="/images/combine.png" alt="COMBINE logo">
 &lt;p>The &amp;ldquo;&lt;strong>Computational Modeling in Biology&lt;/strong>&amp;rdquo; Network (&lt;strong>COMBINE&lt;/strong>) is an initiative to coordinate the development of the various community standards and formats in systems biology, synthetic biology and related fields. HARMONY is a codefest-type meeting, with a focus on development of the standards, interoperability and infrastructure. There are generally not many general discussions or oral presentations during HARMONY; instead, the time is devoted to allowing hands-on hacking and interaction between people focused on practical development of software and standards.&lt;/p>
-&lt;p>HARMONY 2027 will be held at WPI in Worcester, MA, USA from March 8 - 12.&lt;/p>
-&lt;p>Local organizers are &lt;a href="https://www.wpi.edu/people/faculty/emyoung">Eric M. Young&lt;/a> and colleagues.&lt;/p>
-&lt;!-- ## Power outlet
-Type I plugs are used in New Zealand, featuring three flat pins arranged in a triangular pattern. They operate on a voltage of 230V and are designed to ensure safety with an earth pin for grounding.
-[Plugs used in New Zealand (Wikipedia).](https://en.wikipedia.org/wiki/AS/NZS_3112)
-&lt;img src="/images/harmony2026/plug.jpeg" alt="New Zealand power plugs" width="50%" style="margin: auto;" class="img-responsive"> -->
-&lt;!-- # Attendees
-&lt;p>The following are the registered attendees for HARMONY 2026, as of 2026-01-29 01:28 UTC.&lt;/p>
+&lt;p>HARMONY 2027 will be held at Worcester Polytechnic Institute (WPI) in Worcester, Massachusetts, USA, from 8 to 11 March 2027.&lt;/p>
+&lt;p>The local organizer is &lt;a href="https://www.wpi.edu/people/faculty/emyoung">Eric M. Young&lt;/a>, Associate Professor of Chemical Engineering at WPI.&lt;/p>
+&lt;div class="h27-glance">
+&lt;h3>At a glance&lt;/h3>
+&lt;dl>
+&lt;dt>When&lt;/dt>&lt;dd>Monday 8 to Thursday 11 March 2027&lt;/dd>
+&lt;dt>Where&lt;/dt>&lt;dd>Salisbury Laboratories, Worcester Polytechnic Institute (WPI), Worcester, Massachusetts, USA&lt;/dd>
+&lt;dt>Format&lt;/dt>&lt;dd>Codefest: hands-on development of the COMBINE standards and their tools&lt;/dd>
+&lt;dt>Attendance&lt;/dt>&lt;dd>In person or virtual&lt;/dd>
+&lt;dt>Registration&lt;/dt>&lt;dd>Opening soon; early in-person registration closes 15 January&lt;/dd>
+&lt;/dl>
+&lt;/div>
+&lt;h2 id="workshop-location">Workshop Location&lt;/h2>
+&lt;p>HARMONY 2027 will be held in Salisbury Laboratories on the WPI campus (100 Institute Road, Worcester, MA 01609). Room details will be announced soon.&lt;/p>
+&lt;h2 id="arrival-and-transportation">Arrival and Transportation&lt;/h2>
+&lt;h4 id="airports">Airports&lt;/h4>
 &lt;table>
 &lt;thead>
 &lt;tr>
-&lt;th>Name&lt;/th>
-&lt;th>Affiliation&lt;/th>
-&lt;th>Attendance&lt;/th>
-&lt;th>Interests&lt;/th>
+&lt;th>Airport&lt;/th>
+&lt;th>Distance&lt;/th>
+&lt;th>Drive time&lt;/th>
+&lt;th>Notes&lt;/th>
 &lt;/tr>
 &lt;/thead>
 &lt;tbody>
 &lt;tr>
-&lt;td>Hugh Sorby&lt;/td>
-&lt;td>Auckland Bioengineering Institute&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>CellML, SED-ML&lt;/td>
+&lt;td>Boston Logan (BOS)&lt;/td>
+&lt;td>50 miles&lt;/td>
+&lt;td>1 hour&lt;/td>
+&lt;td>Most international flights; see below for ground transport&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>Falk Schreiber&lt;/td>
-&lt;td>University of Konstanz&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>SBGN, SBML, SBOL and SBOL Visual&lt;/td>
+&lt;td>Worcester Regional (ORH)&lt;/td>
+&lt;td>a few miles&lt;/td>
+&lt;td>10 - 15 min&lt;/td>
+&lt;td>Small airport: JetBlue, American and Delta, with nonstops to Philadelphia, New York LaGuardia, Fort Lauderdale and Orlando (&lt;a href="https://www.massport.com/worcester-airport/flights-airlines" target="_blank" rel="noopener">airlines&lt;/a>)&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>Alan Garny&lt;/td>
-&lt;td>University of Auckland&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>CellML, COMBINE Archive, Multicellular Modelling, OMEX Metadata, SED-ML&lt;/td>
+&lt;td>T.F. Green, Providence (PVD)&lt;/td>
+&lt;td>50 miles&lt;/td>
+&lt;td>1 hour&lt;/td>
+&lt;td>Warwick, Rhode Island&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>Weiwei Ai&lt;/td>
-&lt;td>Auckland Bioengineering Institute, University Of Auckland&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>CellML, SED-ML, PE-TAB&lt;/td>
+&lt;td>Bradley, Hartford (BDL)&lt;/td>
+&lt;td>70 miles&lt;/td>
+&lt;td>1 hour 15 min&lt;/td>
+&lt;td>Windsor Locks, Connecticut&lt;/td>
 &lt;/tr>
 &lt;tr>
-&lt;td>Xiaoming Hu&lt;/td>
-&lt;td>Bioquant, University Heidelberg&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>SBML, Data Management, Ro-Crate&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Lucian Smith&lt;/td>
-&lt;td>University of Washington&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>COMBINE Archive, Multicellular Modelling, OMEX Metadata, SBML, SED-ML, FROG&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Chris Myers&lt;/td>
-&lt;td>University of Colorado Boulder&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>COMBINE Archive, SBML, SBOL and SBOL Visual, SED-ML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Frank T. Bergmann&lt;/td>
-&lt;td>BioQUANT, Heidelberg University&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>COMBINE Archive, SBGN, SBML, SED-ML, PE-TAB, FROG&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>David Nickerson&lt;/td>
-&lt;td>Auckland Bioengineering Institute, University of Auckland&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>CellML, COMBINE Archive, Multicellular Modelling, OMEX Metadata, SED-ML, PE-TAB, repositories; model publishing&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Eric Young&lt;/td>
-&lt;td>WPI&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>SBOL and SBOL Visual&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Triana Karnadipa&lt;/td>
-&lt;td>ABI&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>COMBINE Archive, NeuroML, OMEX Metadata&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Pedro T. Monteiro&lt;/td>
-&lt;td>IST - University of Lisbon&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>Multicellular Modelling, SBML, SED-ML, FROG&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>MORETTI Sébastien&lt;/td>
-&lt;td>SIB Swiss Institute of Bioinformatics&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>BioPAX, SBGN, SBML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Ayesha Abubakr&lt;/td>
-&lt;td>St. John&amp;rsquo;s Kilmarnock School&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>BioPAX, CellML, Multicellular Modelling, NeuroML, SBML, SBOL and SBOL Visual, SED-ML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Gonzalo Vidal&lt;/td>
-&lt;td>University of Colorado Boulder&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>SBOL and SBOL Visual&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Hoda Rahimi&lt;/td>
-&lt;td>The University of Auckland&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>BioPAX, CellML, COMBINE Archive, Multicellular Modelling, OMEX Metadata, SBGN, SBML, SED-ML, PE-TAB&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Litian Su&lt;/td>
-&lt;td>Auckland Bioengineering Institute&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>CellML, SBML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Maria Chiara Langella&lt;/td>
-&lt;td>University of Naples Federico II&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>BioPAX, CellML, COMBINE Archive, Multicellular Modelling, SBML, SBOL and SBOL Visual, PE-TAB&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Leo Willyanto Santoso&lt;/td>
-&lt;td>Auckland Bioengineering Institute, The University of Auckland&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>CellML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Koray Atalag&lt;/td>
-&lt;td>Auckland Bioengineering Institute&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>health data interoperability (FHIR, openEHR, SNOMED, LOINC, ICD etc.)&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Lutz Brusch&lt;/td>
-&lt;td>TU Dresden, Germany&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>Multicellular Modelling, SBML, PE-TAB, OpenVT, MultiCellML, MorpheusML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Jarrah Dowrick&lt;/td>
-&lt;td>Auckland Bioengineering Institute&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>CellML, COMBINE Archive, OMEX Metadata, SBGN, SED-ML, FieldML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Goksel Misirli&lt;/td>
-&lt;td>Keele University&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>Multicellular Modelling, OMEX Metadata, SBGN, SBML, SBOL and SBOL Visual&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>&lt;/td>
-&lt;td>University at Buffalo&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Marc Molla Garcia&lt;/td>
-&lt;td>UPF&lt;/td>
-&lt;td>In person&lt;/td>
-&lt;td>BioPAX, CellML, COMBINE Archive, Multicellular Modelling, NeuroML, OMEX Metadata, SBGN, SBML, SBOL and SBOL Visual, SED-ML, PE-TAB, FROG&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Matthias König&lt;/td>
-&lt;td>Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Systems Medicine of the Liver; University of Stuttgart, Institute of Structural Mechanics and Dynamics in Aerospace Engineering&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>CellML, COMBINE Archive, Multicellular Modelling, OMEX Metadata, SBGN, SBML, SED-ML, PE-TAB, FROG&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Augustin Luna&lt;/td>
-&lt;td>National Library of Medicine&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>BioPAX, SBGN&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Hasan Balci&lt;/td>
-&lt;td>National Library of Medicine, NIH&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>SBGN, SBML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Fengkai Zhang&lt;/td>
-&lt;td>NIH, US&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>COMBINE Archive, Multicellular Modelling, OMEX Metadata, SBGN, SBOL and SBOL Visual, SED-ML, PE-TAB&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Te Chen&lt;/td>
-&lt;td>Technical University of Denmark&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>SBML, SED-ML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Viola Rintoul&lt;/td>
-&lt;td>UW Madison&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>CellML, COMBINE Archive, Multicellular Modelling, SBOL and SBOL Visual, SED-ML&lt;/td>
-&lt;/tr>
-&lt;tr>
-&lt;td>Rahuman Sheriff&lt;/td>
-&lt;td>EMBL-EBI&lt;/td>
-&lt;td>Remotely&lt;/td>
-&lt;td>CellML, COMBINE Archive, Multicellular Modelling, OMEX Metadata, SBGN, SBML, SED-ML, PE-TAB, FROG&lt;/td>
+&lt;td>Manchester-Boston (MHT)&lt;/td>
+&lt;td>65 miles&lt;/td>
+&lt;td>1 hour 30 min&lt;/td>
+&lt;td>Manchester, New Hampshire&lt;/td>
 &lt;/tr>
 &lt;/tbody>
 &lt;/table>
---></description></item><item><title>Organizing a COMBINE event</title><link>/events/organizing-combine-events/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/events/organizing-combine-events/</guid><description>&lt;p>The coordination of COMBINE owes much to the people organizing the meetings, and in particular the hosts of the events. Conversely, COMBINE events have become such successes that hosting them boosts recognition in the field, and permits to build or to strengthen collaborations.&lt;/p>
+&lt;p>Distances and drive times to WPI are approximate and without traffic. Boston traffic is heavy at weekday rush hours (about 7:00 - 9:30 AM and 4:00 - 6:30 PM).&lt;/p>
+&lt;h4 id="from-logan-airport-to-worcester">From Logan Airport to Worcester&lt;/h4>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Option&lt;/th>
+&lt;th>Cost, one way&lt;/th>
+&lt;th>Time&lt;/th>
+&lt;th>Notes&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Silver Line + Commuter Rail&lt;/td>
+&lt;td>about $12&lt;/td>
+&lt;td>2 - 2.5 hours&lt;/td>
+&lt;td>Free SL1 bus from every terminal to South Station, then the MBTA Framingham/Worcester Line to Worcester Union Station; trains run about hourly (&lt;a href="https://www.mbta.com/fares/commuter-rail?origin=Worcester&amp;amp;destination=place-sstat" target="_blank" rel="noopener">fares&lt;/a>, &lt;a href="https://www.mbta.com/schedules/commuter-rail" target="_blank" rel="noopener">schedule&lt;/a>)&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Knight&amp;rsquo;s Airport Limousine&lt;/td>
+&lt;td>quote on booking&lt;/td>
+&lt;td>about 1 - 1.5 hours&lt;/td>
+&lt;td>Worcester-based shared shuttle (up to three stops) or private car; book at least 24 hours ahead at &lt;a href="https://www.knightslimo.com/logan-airport" target="_blank" rel="noopener">knightslimo.com&lt;/a> or 1-800-822-5456&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Uber / Lyft&lt;/td>
+&lt;td>about $100 - $150&lt;/td>
+&lt;td>about 1 hour&lt;/td>
+&lt;td>Prices rise at busy times; check the app for a quote&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>From Worcester Union Station, WPI is a short taxi or rideshare ride.&lt;/p>
+&lt;p>Prices and schedules were checked in November 2026 and may change; please confirm before you travel.&lt;/p>
+&lt;h2 id="accommodation">Accommodation&lt;/h2>
+&lt;p>Hotels near WPI include:&lt;/p>
+&lt;ul>
+&lt;li>&lt;a href="https://www.marriott.com/en-us/hotels/boswr-courtyard-worcester/overview/" target="_blank" rel="noopener">Courtyard by Marriott Worcester&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://www.hilton.com/en/hotels/orhwohx-hampton-suites-worcester/" target="_blank" rel="noopener">Hampton Inn &amp;amp; Suites Worcester&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h2 id="meals">Meals&lt;/h2>
+&lt;p>Information on meals will be posted here soon.&lt;/p>
+&lt;h2 id="power-outlet">Power outlet&lt;/h2>
+&lt;p>The USA uses Type A and Type B plugs (two flat pins, with a round earth pin on Type B) at 120V. Attendees from most other countries will need a plug adapter, and should check that their devices accept 120V.&lt;/p>
+&lt;/div></description></item><item><title>Organizing a COMBINE event</title><link>/events/organizing-combine-events/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/events/organizing-combine-events/</guid><description>&lt;p>The coordination of COMBINE owes much to the people organizing the meetings, and in particular the hosts of the events. Conversely, COMBINE events have become such successes that hosting them boosts recognition in the field, and permits to build or to strengthen collaborations.&lt;/p>
 &lt;p>People interested in organizing a meeting should start by filling the &lt;a rel="nofollow" class="external text" href="https://goo.gl/forms/QAQS9sBbJDh1XTwe2">interest survey&lt;/a>. This will permit to highlight the advantages and potential issues associated with each application, and start the discussion with &lt;a rel="nofollow" class="external text" href="/people">COMBINE coordinators&lt;/a>. More information about the organization of COMBINE meetings can be found in the detailed guidelines below.&lt;/p>
 &lt;h1 id="procedure-to-organize-a-combine-meeting">Procedure to organize a COMBINE meeting&lt;/h1>
 &lt;p>People interested in organizing a COMBINE meeting should begin by filling out the &lt;a rel="nofollow" class="external text" href="https://goo.gl/forms/QAQS9sBbJDh1XTwe2">interest survey&lt;/a> as early as possible. This will enable potential hosts to highlight the advantages and possible issues associated with each bid, and start the discussion with the &lt;a href="/people">COMBINE coordinators&lt;/a>. The currently-planned events are listed on the &lt;a href="/events">COMBINE events page&lt;/a>; dates not listed there are usually still up for bidding.&lt;/p>
