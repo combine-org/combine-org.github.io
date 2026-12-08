@@ -28,20 +28,17 @@ important_dates:
 important_links:
 #- name: Agenda
 #  link:
-#- name: Registration
-#  link:
-#- name: Break-outs and tutorials submission
-#  link:
+- name: Break-outs and tutorials submission
+  link: https://forms.gle/fqT4E19oHPGQzkJD6
 #- name: Lightning talks and poster submission
 #  link:
 
 information:
 - name: Registration
   description: Registration will open soon. HARMONY 2027 can be attended in person or virtually. Early in-person registration closes on 15 January 2027, regular in-person registration on 22 February 2027, and late in-person registration runs from 23 February to 7 March 2027. Please register as soon as registration opens; this helps us plan the schedule and match your interests to the timing of the breakouts. Only registered attendees will be sent information related to the meeting.
-  link: https://groups.google.com/g/combine-discuss
 - name: Call for Breakout Sessions and Tutorials
-  description: All attendees can suggest breakout sessions for hacking and/or detailed discussions of certain aspects of one or several of the COMBINE standard(s), metadata and semantic annotations (format-specific or overarching), application and implementations of the COMBINE standards, or any other topic relevant for the COMBINE community. Proposals are reviewed on a rolling basis, so early submissions get an early decision. The call for breakouts and tutorials will be announced shortly.
-  link: https://groups.google.com/g/combine-discuss
+  description: All attendees can suggest breakout sessions for hacking and/or detailed discussions of certain aspects of one or several of the COMBINE standard(s), metadata and semantic annotations (format-specific or overarching), application and implementations of the COMBINE standards, or any other topic relevant for the COMBINE community. Proposals are reviewed on a rolling basis, so early submissions get an early decision. Submit a proposal through the breakouts and tutorials form.
+  link: https://forms.gle/fqT4E19oHPGQzkJD6
 - name: Call for Lightning Talks and Posters
   description: Attendees can request a lightning talk (5 min max.) and/or a poster. Talks will take place during the community session and posters will be displayed throughout the meeting. The call for lightning talks and posters will be announced shortly.
   link: https://groups.google.com/g/combine-discuss
