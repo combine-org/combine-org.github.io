@@ -20,7 +20,7 @@ important_dates:
   - name: Regular registration closing date (in-person)
     date: 22 February 2027
   - name: Late registration (in-person)
-    date: 22 February - 7 March 2027
+    date: 23 February - 7 March 2027
   - name: Registration closing date (virtual)
     date: 8 March 2027
 
@@ -37,7 +37,7 @@ important_links:
 
 information:
 - name: Registration
-  description: Registration will open soon. HARMONY 2027 can be attended in person or virtually. Early in-person registration closes on 15 January 2027, regular in-person registration on 22 February 2027, and late in-person registration runs from 22 February to 7 March 2027. Please register as soon as registration opens; this helps us plan the schedule and match your interests to the timing of the breakouts. Only registered attendees will be sent information related to the meeting.
+  description: Registration will open soon. HARMONY 2027 can be attended in person or virtually. Early in-person registration closes on 15 January 2027, regular in-person registration on 22 February 2027, and late in-person registration runs from 23 February to 7 March 2027. Please register as soon as registration opens; this helps us plan the schedule and match your interests to the timing of the breakouts. Only registered attendees will be sent information related to the meeting.
   link: https://groups.google.com/g/combine-discuss
 - name: Call for Breakout Sessions and Tutorials
   description: All attendees can suggest breakout sessions for hacking and/or detailed discussions of certain aspects of one or several of the COMBINE standard(s), metadata and semantic annotations (format-specific or overarching), application and implementations of the COMBINE standards, or any other topic relevant for the COMBINE community. Proposals are reviewed on a rolling basis, so early submissions get an early decision. The call for breakouts and tutorials will be announced shortly.
