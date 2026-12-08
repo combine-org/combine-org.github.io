@@ -35,7 +35,7 @@ important_links:
 
 information:
 - name: Registration
-  description: Registration will open soon. HARMONY 2027 can be attended in person or virtually. Registration fees are US$175 for early in-person registration (by 15 January 2027), US$200 for in-person registration after that date, and US$25 for virtual attendance. The in-person fee covers the venue, lunches and coffee breaks, and the workshop dinner. Please register as soon as registration opens; this helps us plan the schedule and match your interests to the timing of the breakouts. Only registered attendees will be sent information related to the meeting.
+  description: Registration will open soon. HARMONY 2027 can be attended in person or virtually. Early in-person registration closes on 15 January 2027. Please register as soon as registration opens; this helps us plan the schedule and match your interests to the timing of the breakouts. Only registered attendees will be sent information related to the meeting.
   link: https://groups.google.com/g/combine-discuss
 - name: Call for Breakout Sessions and Tutorials
   description: All attendees can suggest breakout sessions for hacking and/or detailed discussions of certain aspects of one or several of the COMBINE standard(s), metadata and semantic annotations (format-specific or overarching), application and implementations of the COMBINE standards, or any other topic relevant for the COMBINE community. Proposals are reviewed on a rolling basis, so early submissions get an early decision. The call for breakouts and tutorials will be announced shortly.
@@ -110,7 +110,7 @@ The local organizer is <a href="https://www.wpi.edu/people/faculty/emyoung">Eric
 <dt>Where</dt><dd>Salisbury Laboratories, Worcester Polytechnic Institute (WPI), Worcester, Massachusetts, USA</dd>
 <dt>Format</dt><dd>Codefest: hands-on development of the COMBINE standards and their tools</dd>
 <dt>Attendance</dt><dd>In person or virtual</dd>
-<dt>Registration</dt><dd>Opening soon; US$175 in person by 15 January, US$200 after, US$25 virtual</dd>
+<dt>Registration</dt><dd>Opening soon; early in-person registration closes 15 January</dd>
 </dl>
 </div>
 
